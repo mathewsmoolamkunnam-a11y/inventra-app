@@ -1,0 +1,2 @@
+# inventra-app
+demo application
